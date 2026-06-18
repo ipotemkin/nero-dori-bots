@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Bot data (Nero SQLite context)
+data/
+*.db
+
+# OS
+.DS_Store
+
+# Project-specific
+etc/
